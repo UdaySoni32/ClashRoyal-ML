@@ -1,0 +1,3 @@
+Initializing Clash Royale Game Over Demo
+Simulating King Tower Destruction...
+Final Hit! Game Over? True. Winner: 0

@@ -1,0 +1,4 @@
+Benchmarking Core Environment for 20000 steps...
+Total Time: 0.2226s
+TPS (Ticks Per Second): 89832.93
+SUCCESS: Performance > 1000 TPS.

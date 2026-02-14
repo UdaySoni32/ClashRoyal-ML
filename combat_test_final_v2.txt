@@ -1,0 +1,3 @@
+test_combat_damage: PASS
+test_death_removal: PASS
+All tests passed!

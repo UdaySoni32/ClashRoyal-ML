@@ -1,0 +1,3 @@
+test_straight_line_movement: PASS
+test_bridge_routing: PASS
+All tests passed!

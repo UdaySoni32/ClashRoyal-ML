@@ -1,0 +1,6 @@
+Test 1: Determinism with Same Seed (42)
+Hands match. Testing run execution equality...
+PASS
+Test 2: Variance with Different Seeds (42 vs 999)
+PASS
+All tests passed!

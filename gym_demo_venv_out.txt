@@ -1,0 +1,22 @@
+/home/uday/Documents/ClashRoyal-ML/.venv/lib/python3.14/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `reset()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+/home/uday/Documents/ClashRoyal-ML/.venv/lib/python3.14/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `step()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+Initializing Gym Env...
+Running Random Agent Loop...
+Tick: 1
+P1 Elixir: 2.0
+Entities: 7
+Tick: 21
+P1 Elixir: 2.4
+Entities: 7
+Tick: 41
+P1 Elixir: 2.7
+Entities: 7
+Tick: 61
+P1 Elixir: 0.1
+Entities: 7
+Tick: 81
+P1 Elixir: 0.4
+Entities: 7
+Demo complete.

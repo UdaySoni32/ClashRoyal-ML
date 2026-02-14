@@ -1,0 +1,12 @@
+Running 5 matches: LaneSpam (P1) vs Random (P2)
+Traceback (most recent call last):
+  File "/home/uday/Documents/ClashRoyal-ML/evaluate_agents.py", line 107, in <module>
+    main()
+    ~~~~^^
+  File "/home/uday/Documents/ClashRoyal-ML/evaluate_agents.py", line 93, in main
+    winner, steps = run_match(env, agent1, agent2, render=args.render)
+                    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/uday/Documents/ClashRoyal-ML/evaluate_agents.py", line 67, in run_match
+    print(f"Match Steps: {steps}, P1 HP: {core.state.players[0].towers[0].hp if core.state.players[0].towers else 0}", end='\r')
+                                                                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'Player' object has no attribute 'towers'

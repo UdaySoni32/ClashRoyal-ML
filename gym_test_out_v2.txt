@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "/home/uday/Documents/ClashRoyal-ML/tests/test_gym_env.py", line 2, in <module>
+    import gymnasium as gym
+ModuleNotFoundError: No module named 'gymnasium'

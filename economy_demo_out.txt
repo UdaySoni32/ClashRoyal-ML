@@ -1,0 +1,24 @@
+Initializing Clash Royale Economy Demo
+Initial Hand: ['Knight', 'Archers', 'Giant', 'Minions']
+Running...
+-- Trying to play Knight (Cost: 3.0) --
+T=0.0s | Elixir: 2.0 | Hand: ['Archers', 'Giant', 'Minions', 'Knight']
+T=1.0s | Elixir: 2.4 | Hand: ['Archers', 'Giant', 'Minions', 'Knight']
+T=2.0s | Elixir: 2.7 | Hand: ['Archers', 'Giant', 'Minions', 'Knight']
+-- Trying to play Archers (Cost: 3.0) --
+T=3.0s | Elixir: 0.1 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+T=4.0s | Elixir: 0.4 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+T=5.0s | Elixir: 0.8 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+-- Trying to play Giant (Cost: 5.0) --
+T=6.0s | Elixir: 1.2 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+T=7.0s | Elixir: 1.5 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+T=8.0s | Elixir: 1.9 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+-- Trying to play Giant (Cost: 5.0) --
+T=9.0s | Elixir: 2.2 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+T=10.0s | Elixir: 2.6 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+T=11.0s | Elixir: 2.9 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+-- Trying to play Giant (Cost: 5.0) --
+T=12.0s | Elixir: 3.3 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+T=13.0s | Elixir: 3.7 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+T=14.0s | Elixir: 4.0 | Hand: ['Giant', 'Minions', 'Knight', 'Archers']
+Demo complete.

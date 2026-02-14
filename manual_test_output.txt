@@ -1,0 +1,4 @@
+test_engine_initialization: PASS
+test_engine_loop_basics: PASS
+test_full_match_completion: PASS
+All tests passed!

@@ -1,0 +1,2 @@
+test_combat_damage: PASS
+Test failed: 

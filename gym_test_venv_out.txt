@@ -1,0 +1,9 @@
+/home/uday/Documents/ClashRoyal-ML/.venv/lib/python3.14/site-packages/gymnasium/utils/passive_env_checker.py:158: UserWarning: [33mWARN: The obs returned by the `reset()` method is not within the observation space.[0m
+  logger.warn(f"{pre} is not within the observation space.")
+Test 1: Gym Reset
+Reset OK. Obs shapes correct.
+Test 2: Gym Step
+Step OK.
+Test 3: Gym Registration
+Registration OK.
+All tests passed!

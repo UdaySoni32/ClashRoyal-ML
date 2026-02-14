@@ -1,0 +1,42 @@
+Initializing Clash Royale Core Engine...
+Initial State: GameState(tick=0, entities=0)
+Running simulation loop...
+Step 100: Tick=100, P1 Elixir=6.79
+Step 200: Tick=200, P1 Elixir=8.57
+Step 300: Tick=300, P1 Elixir=10.00
+Step 400: Tick=400, P1 Elixir=10.00
+Step 500: Tick=500, P1 Elixir=10.00
+Step 600: Tick=600, P1 Elixir=10.00
+Step 700: Tick=700, P1 Elixir=10.00
+Step 800: Tick=800, P1 Elixir=10.00
+Step 900: Tick=900, P1 Elixir=10.00
+Step 1000: Tick=1000, P1 Elixir=10.00
+Step 1100: Tick=1100, P1 Elixir=10.00
+Step 1200: Tick=1200, P1 Elixir=10.00
+Step 1300: Tick=1300, P1 Elixir=10.00
+Step 1400: Tick=1400, P1 Elixir=10.00
+Step 1500: Tick=1500, P1 Elixir=10.00
+Step 1600: Tick=1600, P1 Elixir=10.00
+Step 1700: Tick=1700, P1 Elixir=10.00
+Step 1800: Tick=1800, P1 Elixir=10.00
+Step 1900: Tick=1900, P1 Elixir=10.00
+Step 2000: Tick=2000, P1 Elixir=10.00
+Step 2100: Tick=2100, P1 Elixir=10.00
+Step 2200: Tick=2200, P1 Elixir=10.00
+Step 2300: Tick=2300, P1 Elixir=10.00
+Step 2400: Tick=2400, P1 Elixir=10.00
+Step 2500: Tick=2500, P1 Elixir=10.00
+Step 2600: Tick=2600, P1 Elixir=10.00
+Step 2700: Tick=2700, P1 Elixir=10.00
+Step 2800: Tick=2800, P1 Elixir=10.00
+Step 2900: Tick=2900, P1 Elixir=10.00
+Step 3000: Tick=3000, P1 Elixir=10.00
+Step 3100: Tick=3100, P1 Elixir=10.00
+Step 3200: Tick=3200, P1 Elixir=10.00
+Step 3300: Tick=3300, P1 Elixir=10.00
+Step 3400: Tick=3400, P1 Elixir=10.00
+Step 3500: Tick=3500, P1 Elixir=10.00
+Step 3600: Tick=3600, P1 Elixir=10.00
+Match finished in 0.0007 seconds (real-time).
+Total ticks: 3600
+Simulation Speed: 5113272.74 ticks/sec

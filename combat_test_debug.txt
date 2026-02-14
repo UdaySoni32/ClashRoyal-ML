@@ -1,0 +1,2 @@
+test_combat_damage: PASS
+Test failed: Entity 1 should be dead but is in state: {1: Unit(id=1, team=1, hp=90, pos=(5.00, 6.00))}

@@ -1,0 +1,7 @@
+Test 1: King Kill Victory
+PASS
+Test 2: Time Limit (3 min) with Tower Advantage
+PASS
+Test 3: Overtime Sudden Death
+PASS
+All tests passed!
